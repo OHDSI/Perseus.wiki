@@ -12,7 +12,7 @@ Perseus combines intuitive and easy to use Web-based UI for design and implement
     * [Order/Filters](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-tables-to-CDM-tables#change-order-and-apply-filters-to-the-sourcedestination-tables)
     * [Drop links](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-tables-to-CDM-tables#drop-links)
     * [Filter by source fields/Field details](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-tables-to-CDM-tables#filter-source-tables-by-source-fieldsshow-source-field-details)
-    * [Concatenating native tables](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-tables-to-CDM-tables#concatenating_native_tables)
+    * [Concatenating native tables](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-tables-to-CDM-tables#concatenating-native-tables)
 
   * [[Link native fields to CDM fields]]
     * [Start mapping](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#start-field-mapping)
