@@ -13,8 +13,8 @@ Perseus combines intuitive and easy to use Web-based UI for design and implement
     * [Drop links](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-tables-to-CDM-tables#drop-links)
     * [Filter by source fields/Field details](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-tables-to-CDM-tables#filter-source-tables-by-source-fieldsshow-source-field-details)
   * [[Link native fields to CDM fields]]
-  * [Similar fields]
-  * [Concept configuaration]
+  * [[Similar fields]]
+  * [[Concept configuration]]
   * [[Search in the standardized vocabularies]]
   * [[Save/continue progress]]
   * [[Convert native to CDM]]
