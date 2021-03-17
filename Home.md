@@ -5,6 +5,8 @@ Perseus combines intuitive and easy to use Web-based UI for design and implement
 ## Tutorials
 
   * [[Connecting to native data]]
+    * [Scan native](https://github.com/SoftwareCountry/Perseus/wiki/Connecting-to-native-data#scan-native-databasefiles)
+    * [White Rabbit scan report](https://github.com/SoftwareCountry/Perseus/wiki/Connecting-to-native-data#open-white-rabbit-scan-report)
   * [[Link native/raw tables to CDM tables]]
     * [Link tables](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-raw-tables-to-CDM-tables#link-tables)
     * [Order/Filters](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-raw-tables-to-CDM-tables#change-order-and-apply-filters-to-the-sourcedestination-tables)
