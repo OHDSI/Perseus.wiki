@@ -11,3 +11,4 @@
 ## Filter source tables by source fields/show source field details  
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesSourceFields.gif"  height="600"/>
 
+## Concatenating native tables
