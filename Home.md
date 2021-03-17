@@ -7,7 +7,7 @@ Perseus combines intuitive and easy to use Web-based UI for design and implement
   * [[Connecting to native data]]
   * [[Link native/raw tables to CDM tables]]
   * [[Link native/raw fields to CDM fields]]
-  * [[Search in the standardized vocabularies]
+  * [[Search in the standardized vocabularies]]
   * [[Save/continue progress]]
   * [[Convert native to CDM]]
   * [[Generate ETL document]] 
