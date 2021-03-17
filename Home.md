@@ -8,7 +8,7 @@ Perseus combines intuitive and easy to use Web-based UI for design and implement
   * [[Link native/raw tables to CDM tables]]
     * [Link tables](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-raw-tables-to-CDM-tables#link-tables).
     * [Order/Filters](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-raw-tables-to-CDM-tables#2-change-order-and-apply-filters-to-the-sourcedestination-tables).
-    * [Drop links](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-raw-tables-to-CDM-tables#drop-links).
+    * [https://github.com/SoftwareCountry/Perseus/wiki/Link-native-raw-tables-to-CDM-tables](#drop-links).
     * [Filter by source fields/Field details](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-raw-tables-to-CDM-tables#filter-source-tables-by-source-fieldsshow-source-field-details).
   * [[Link native/raw fields to CDM fields]]
   * [[Search in the standardized vocabularies]]
