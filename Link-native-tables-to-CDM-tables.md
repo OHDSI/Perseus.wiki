@@ -12,3 +12,4 @@
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesSourceFields.gif"  height="600"/>
 
 ## Concatenating native tables
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesView.gif"  height="600"/>
