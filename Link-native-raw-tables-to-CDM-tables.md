@@ -1,12 +1,12 @@
-## 1. Link tables
+## Link tables
 
 ![Link tables](https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTables.gif)
 
-## 2. Change order and apply filters to the source/destination tables
+## Change order and apply filters to the source/destination tables
 ![Open report](https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesOrderFilter.gif)
 
-## 3. Drop links
+## Drop links
 ![Open report](https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesDrop.gif)
 
-## 4. Filter source tables by source fields/show source field details  
+## Filter source tables by source fields/show source field details  
 ![Open report](https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesSourceFields.gif)
