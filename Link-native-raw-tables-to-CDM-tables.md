@@ -10,3 +10,5 @@
 
 ## Filter source tables by source fields/show source field details  
 ![Open report](https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesSourceFields.gif)
+
+# <a id="extension"></a> Extensions
