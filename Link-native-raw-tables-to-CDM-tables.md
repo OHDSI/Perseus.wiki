@@ -8,5 +8,6 @@
 ## Drop links
 ![Open report](https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesDrop.gif)
 
-## Filter source tables by source fields/show source field details  
+## 4
+Filter source tables by source fields/show source field details  
 ![Open report](https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesSourceFields.gif)
