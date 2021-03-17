@@ -1,16 +1,13 @@
 ## Link tables
 
-![Link tables](https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTables.gif)
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTables.gif"  height="600"/>
 
 ## Change order and apply filters to the source/destination tables
-![Open report](https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesOrderFilter.gif)
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesOrderFilter.gif"  height="600"/>
 
 ## Drop links
-![Open report](https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesDrop.gif)
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesDrop.gif"  height="600"/>
 
 ## Filter source tables by source fields/show source field details  
-![Open report](https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesSourceFields.gif)
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesSourceFields.gif"  height="600"/>
 
-<h4 id="login-optional-fields">
-Optional Fields
-</h4>
