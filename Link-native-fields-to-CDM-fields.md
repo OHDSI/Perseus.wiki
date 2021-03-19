@@ -27,5 +27,3 @@
 
 ## Similar fields
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsSimilar.gif"  height="600"/>
-
-## Concept configuration
