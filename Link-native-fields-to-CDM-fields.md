@@ -1,11 +1,17 @@
 ## Start field mapping
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsStart.gif"  height="600"/>
 
 ## Direct mapping
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsDirect.gif"  height="600"/>
 
 ## Constant
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsConst.gif"  height="600"/>
 
 ## Sql functions
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsSql.gif"  height="600"/>
 
 ## Vocabulary lookup
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsLookup.gif"  height="600"/>
 
 ## Mixed
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsMix.gif"  height="600"/>
