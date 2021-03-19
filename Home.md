@@ -24,9 +24,9 @@ Perseus combines intuitive and easy to use Web-based UI for design and implement
     * [Fields groups](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#fields-groups)
     * [Clone](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#clone)
     * [Condition](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#condition)
+    * [Similar fields](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#similar-fields)
+    * [Concept configuration](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#concept-configuration)
 
-  * [[Similar fields]]
-  * [[Concept configuration]]
   * [[Search in the standardized vocabularies]]
   * [[Save/continue progress]]
   * [[Convert native to CDM]]
