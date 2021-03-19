@@ -19,8 +19,8 @@
 ## Fields groups
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsGroups.gif"  height="600"/>
 
-##Clone
+## Clone
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsClone.gif"  height="600"/>
 
-##Condition
+## Condition
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsCondition.gif"  height="600"/>
