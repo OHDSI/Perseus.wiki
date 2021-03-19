@@ -15,3 +15,12 @@
 
 ## Mixed
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsMix.gif"  height="600"/>
+
+## Fields groups
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsGroups.gif"  height="600"/>
+
+##Clone
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsClone.gif"  height="600"/>
+
+##Condition
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsCondition.gif"  height="600"/>
