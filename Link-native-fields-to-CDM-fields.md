@@ -1,4 +1,7 @@
 ## Start field mapping
+To start field mapping: 
+* Use double click on pair of native and cdm tables 
+* Or "Go To Link Fields" button 
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsStart.gif"  height="600"/>
 
 ## Direct mapping
