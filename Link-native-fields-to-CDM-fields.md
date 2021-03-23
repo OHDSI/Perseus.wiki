@@ -37,6 +37,7 @@ You can add condition for each clones, CDM entity will be created only if entere
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsCondition.gif"  height="600"/>
 
 ## Similar fields
+Fields with same names available in Similar tab. All actions with similar fields will be repeated on corresponding fields.
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsSimilar.gif"  height="600"/>
 
 ## Concept configuration
