@@ -1,6 +1,6 @@
 Perseus allows search and browsing the Standardized Vocabularies for the OMOP CDM.
 
-** Features
+## Features
 * Search by keyword
 * Filter
 * Local Vocabulary or [Athena](https://athena.ohdsi.org/) Vocabulary 
