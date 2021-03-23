@@ -25,7 +25,7 @@ Sql function transformation can be used together with Vocabulary lookup transfor
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsMix.gif"  height="600"/>
 
 ## Fields groups
-Use ctrl to select multiple source fields and create group
+Use ctrl key to select multiple source fields and create group
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsGroups.gif"  height="600"/>
 
 ## Clone
