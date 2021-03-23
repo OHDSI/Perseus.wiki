@@ -29,6 +29,7 @@ Use ctrl key to select multiple source fields and create group
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsGroups.gif"  height="600"/>
 
 ## Clone
+Fields settings can be cloned (fields mappings will be copied to the new clone). CDM entity will be created for each clones.
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsClone.gif"  height="600"/>
 
 ## Condition
