@@ -5,6 +5,7 @@ UI allows:
 3. Search CDM tables by table name
 4. Filter CDM tables by table type (Meta-Data, Clinical Data, Health System Data, Health Economics, Derived Elements, Results Schema)
 5. Change source/CDM table order
+6. Combine source tables
 
 ## Link tables
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTables.gif"  height="600"/>
