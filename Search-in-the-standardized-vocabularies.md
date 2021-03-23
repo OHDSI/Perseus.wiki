@@ -1,1 +1,1 @@
-<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/SaveOpen.gif"  height="600"/>
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/Vocabulary.gif"  height="600"/>
