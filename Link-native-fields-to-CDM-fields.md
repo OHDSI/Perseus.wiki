@@ -17,12 +17,15 @@ The entered SQL function will applied to the value from source field before move
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsSql.gif"  height="600"/>
 
 ## Vocabulary lookup
+The configured lookup will be used for mapping value from the source field to concept ID before move to the CDM field
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsLookup.gif"  height="600"/>
 
 ## Mixed
+Sql function transformation can be used together with Vocabulary lookup transformation
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsMix.gif"  height="600"/>
 
 ## Fields groups
+Use ctrl to select multiple source fields and create group
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsGroups.gif"  height="600"/>
 
 ## Clone
