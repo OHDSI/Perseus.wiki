@@ -17,7 +17,7 @@ Perseus combines intuitive and easy to use Web-based UI for design and implement
   * [[Link native fields to CDM fields]]
     * [Start mapping](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#start-field-mapping)
     * [Direct mapping](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#direct-mapping)
-    * [Direct mapping](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#direct-mapping)
+    * [Constant](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#constant)
     * [Sql functions](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#sql-functions)
     * [Vocabulary lookup](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#vocabulary-lookup)
     * [Mixed](https://github.com/SoftwareCountry/Perseus/wiki/Link-native-fields-to-CDM-fields#mixed)
