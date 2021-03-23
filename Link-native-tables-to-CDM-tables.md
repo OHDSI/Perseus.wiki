@@ -1,5 +1,13 @@
 ## Link tables
 
+Use drag-and-drop to map source (native) tables with CDM tables.
+UI allows:
+1. Search source tables by table name
+2. Search source tables by column name
+3. Search CDM tables by table name
+4. Filter CDM tables by table type (Meta-Data, Clinical Data, Health System Data, Health Economics, Derived Elements, Results Schema)
+5. Change source/CDM table order
+
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTables.gif"  height="600"/>
 
 ## Change order and apply filters to the source/destination tables
