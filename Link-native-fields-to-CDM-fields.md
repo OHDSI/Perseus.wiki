@@ -5,13 +5,15 @@ To start field mapping:
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsStart.gif"  height="600"/>
 
 ## Direct mapping
-Value from source field will be moved to CDM field as it is without modification.
+The value from the source field will be moved to the CDM field as it is without modification.
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsDirect.gif"  height="600"/>
 
 ## Constant
+The entered value will be used in the CDM field
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsConst.gif"  height="600"/>
 
 ## Sql functions
+The entered SQL function will applied to the value from source field before move to the CDM field
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsSql.gif"  height="600"/>
 
 ## Vocabulary lookup
