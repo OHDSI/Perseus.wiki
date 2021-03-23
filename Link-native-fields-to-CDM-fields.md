@@ -33,6 +33,7 @@ Fields settings can be cloned (fields mappings will be copied to the new clone).
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsClone.gif"  height="600"/>
 
 ## Condition
+You can add condition for each clones, CDM entity will be created only if enteredcondition expression is TRUE.
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsCondition.gif"  height="600"/>
 
 ## Similar fields
