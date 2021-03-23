@@ -8,6 +8,7 @@ The typical sequence:
 3. Map fields
 4. Convert to CDM
 5. Check data quality
+6. Save mapping
 
 ## Tutorials
 
