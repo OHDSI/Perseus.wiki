@@ -41,4 +41,12 @@ Fields with same names available in Similar tab. All actions with similar fields
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsSimilar.gif"  height="600"/>
 
 ## Concept configuration
+Concept configuration dialog is for main concepts (condition occurrence, procedure occurrence, drug exposure concepts...). 
+Main concept has:
+* Source value - original(native) value, original value + sql transformation or constant
+* Concept Id - original(native) value, original value + sql transformation or constant or lookup (source to standard) 
+* Source Concept Id - lookup (source to source)
+* Type Concept Id - original(native) value, original value + sql transformation or constant
+
+For each concept field will be created separate CDM entity.
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsConcept.gif"  height="600"/>
