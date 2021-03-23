@@ -5,6 +5,7 @@ To start field mapping:
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsStart.gif"  height="600"/>
 
 ## Direct mapping
+Value from source field will be moved to CDM field as it is without modification.
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsDirect.gif"  height="600"/>
 
 ## Constant
