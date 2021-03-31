@@ -1,9 +1,3 @@
-You can use configured mapping for conversion source database to CDM format, supported database platforms (SQL Server, PostgreSQL, MySQL)
+Mapping can be saved to local disk and loaded from local disk
 
-The typical sequence for converting native dataset to the CDM format:
-
-1. Open or create mapping
-2. Specify source connection string (server name, port, database name, schema name) 
-3. Specify CDM connection string (server name, port, database name, schema name) 
-
-<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/convertToCdm.gif"  height="600"/>
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/SaveOpen.gif"  height="600"/>
