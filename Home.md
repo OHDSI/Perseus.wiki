@@ -1,6 +1,6 @@
 ## Perseus 
 
-Perseus combines intuitive and easy to use Web-based UI for design and implement ETL (extract, transform, and load) configuration and service for conversion the native/raw data to the OMOP Common Data Model (CDM).
+Perseus combines intuitive and easy-to-use Web-based UI for design and implementation of ETL (extract, transform, and load) configuration and service for conversion the native/raw data to the OMOP Common Data Model (CDM).
 
 The typical sequence:
 1. Scan native data
