@@ -23,3 +23,4 @@ The user can assign different tables (or views) to the required CDM tables.
 
 ## Concatenating native tables
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkTablesView.gif"  height="600"/>
+This tool allows to join two or more tables using the SQL Query. The queries are pre-defined by the system; the user only needs to choose native tables to join and input the keys to perform joining.
