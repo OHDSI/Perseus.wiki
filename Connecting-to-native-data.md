@@ -3,8 +3,9 @@ To start working on ETL, you need to scan a native database or load a scan repor
 
 The typical sequence:
 
-1. Connect to the source database (you need to input the credentials of the database) or delimited text file and click "Test Connection". 
-*The user can operate with the following data types:* delimited text files, SAS files, MySQL, SQL Server, Oracle, PostgreSQL, Microsoft Access, Amazon RedShift, PDW, Teradata, Google BigQuery, Azure SQL Database.
+1. Connect to the source database (you need to input the credentials of the database) or delimited text file and click "Test Connection".
+
+**The user can operate with the following data types:** delimited text files, SAS files, MySQL, SQL Server, Oracle, PostgreSQL, Microsoft Access, Amazon RedShift, PDW, Teradata, Google BigQuery, Azure SQL Database.
 2. Select the tables to be scanned.
 3. Upload scan report to the Perseus or download to local machine.
 
