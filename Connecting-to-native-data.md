@@ -6,19 +6,20 @@ The typical sequence:
 1. Connect to the source database (you need to input the credentials of the database) or delimited text file and click "Test Connection".
 
 **The user can operate with the following data types:** delimited text files, SAS files, MySQL, SQL Server, Oracle, PostgreSQL, Microsoft Access, Amazon RedShift, PDW, Teradata, Google BigQuery, Azure SQL Database.
+
 2. Select the tables to be scanned.
-3. Upload scan report to the Perseus or download to local machine.
+3. Upload the scan report to Perseus or download it to a local machine.
 
 
 Scan options:
 
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/ScanSettings.PNG"  height="200"/>
 
-* "Scan field values" - tells that you would like to investigate raw data items within tables selected for a scan (i.e. if you select Table A, scan will review the contents in each column in Table A). Unchecking the "Scan field values" tells scan to not review or report on any of the raw data items.
-* "Min cell count" - By default, this is set to 5, meaning values in the source data that appear less than 5 times will not appear in the report.
-* "Rows per table" - By default, sacan will random 100,000 rows in the table. There are other options to review 500,000, 1 million or all rows within the table.
-* "Max distinct values" - By default, this is set to 1,000, meaning a maximum of 1,000 distinct values per field will appear in the scan report. This option can be set to 100, 1,000 or 10,000 distinct values.
-* "Numeric stats" - if checked checked, then a set of statistics is calculated for all integer, real and date data types.
+* "Scan field values" - defines raw data items to be analyzed within the tables selected for a scan (i.e. if the user selects Table A, the scan will analyze the contents of each Table A column). Uncheck "Scan field values" in order NOT TO analyze and NOT TO report on any of the raw data items.
+* "Min cell count" - By default, this parameter is set to 5, meaning the source data values that are repeated less than 5 times will not be considered in the report.
+* "Rows per table" - By default, scan will randomize 100,000 rows in the table. Options to review 500,000, 1,000,000 or all the rows within the table are also available to the user.
+* "Max distinct values" - By default, this parameter is set to 1,000, meaning that the scan report will contain maximum of 1,000 distinct values per field. This option can also be set to 100, 1,000 or 10,000 distinct values.
+* "Numeric stats" - if checked, the set of statistics will be calculated for all integer, real and date data types.
 
 ## Scan native database/files
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/ScanData.gif"  height="600"/>
