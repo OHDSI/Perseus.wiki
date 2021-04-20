@@ -1,6 +1,6 @@
 ## Start field mapping
 To start field mapping: 
-* Use double click on pair of native and cdm tables 
+* Use double click on a pair of native and cdm tables 
 * Or "Go To Link Fields" button 
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsStart.gif"  height="600"/>
 
@@ -13,31 +13,31 @@ The entered value will be used in the CDM field
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsConst.gif"  height="600"/>
 
 ## Sql functions
-The entered SQL function will applied to the value from source field before move to the CDM field
+The entered SQL function will be applied to the source field value prior to the transition to the CDM field
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsSql.gif"  height="600"/>
 
 ## Vocabulary lookup
-The configured lookup will be used for mapping value from the source field to concept ID before move to the CDM field
+A configured lookup will be used for mapping value from the source field to concept ID prior to the transition to the CDM field
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsLookup.gif"  height="600"/>
 
 ## Mixed
-Sql function transformation can be used together with Vocabulary lookup transformation
+An SQL function transformation can be used together with Vocabulary lookup transformation
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsMix.gif"  height="600"/>
 
 ## Fields groups
-Use ctrl key to select multiple source fields and create group
+Use ctrl key to select multiple source fields and create a group
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsGroups.gif"  height="600"/>
 
 ## Clone
-Fields settings can be cloned (fields mappings will be copied to the new clone). CDM entity will be created for each clones.
+Fields settings can be cloned (fields mappings will be copied to the new clone). A CDM entity will be created for each clone.
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsClone.gif"  height="600"/>
 
 ## Condition
-You can add condition for each clones, CDM entity will be created only if enteredcondition expression is TRUE.
+You can add a condition for each clone; the CDM entity will be created only when the entered condition expression is TRUE.
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsCondition.gif"  height="600"/>
 
 ## Similar fields
-Fields with same names available in Similar tab. All actions with similar fields will be repeated on corresponding fields.
+Fields with the same names are available in Similar tab. All actions with the similar fields will be repeated on the corresponding fields.
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsSimilar.gif"  height="600"/>
 
 ## Concept configuration
@@ -48,5 +48,5 @@ Main concept has:
 * Source Concept Id - lookup (source to source)
 * Type Concept Id - original(native) value, original value + sql transformation or constant
 
-For each concept field will be created separate CDM entity.
+For each concept field a separate CDM entity will be created.
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsConcept.gif"  height="600"/>
