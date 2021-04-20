@@ -48,5 +48,8 @@ Main concept has:
 * Source Concept Id - lookup (source to source)
 * Type Concept Id - original(native) value, original value + sql transformation or constant
 
+**What is concept?**
+In CDM data tables the content of each record is fully normalized and represented through Concepts. Concepts are stored in Event tables with their CONCEPT_ID values, which are foreign keys to the CONCEPT table, which serves as the general reference table. All CDM instances use the same CONCEPT table as a reference of the Concepts, which together with the Common Data Model is a key mechanism of interoperability and the foundation of the OHDSI research network.
+
 For each concept field a separate CDM entity will be created.
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsConcept.gif"  height="600"/>
