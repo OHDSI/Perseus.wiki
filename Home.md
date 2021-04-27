@@ -38,6 +38,7 @@ The typical sequence:
   * [[Search in the standardized vocabularies]]
   * [[Save/continue progress]]
   * [[Convert native to CDM]]
+  * [[Convert Fake data to CDM]]
   * [[Generate ETL document]] 
   * [[Check data quality]] 
 
