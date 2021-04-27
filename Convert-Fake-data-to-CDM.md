@@ -11,3 +11,5 @@ This feature allows one to create a fake dataset based on a scan report. The gen
 
 **Max rows per table** sets the number of rows of each output table. By default, it is set to **10,000**.
 By checking the **Uniform Sampling** box will generate the fake data uniformly. The frequency of each of the values will be treated as being 1, but the value sampling will still be random. This increases the chance that each of the values in the scan report is at least once represented in the output data.
+
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/FakeData.gif"  height="600"/>
