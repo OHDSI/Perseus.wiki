@@ -14,7 +14,12 @@ The entered value will be used in the CDM field
 
 ## Sql functions
 The entered SQL function will be applied to the source field value prior to the transition to the CDM field
-<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsSql.gif"  height="600"/>
+
+### Visual mode 
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsSqlVisual.gif"  height="600"/>
+
+### Manual mode 
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsSqlManual.gif"  height="600"/>
 
 ## Vocabulary lookup
 A configured lookup will be used for mapping value from the source field to concept ID prior to the transition to the CDM field
