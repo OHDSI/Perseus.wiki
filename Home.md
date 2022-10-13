@@ -41,6 +41,7 @@ The typical sequence:
   * [[Convert Fake data to CDM]]
   * [[Generate ETL document]] 
   * [[Check data quality]] 
+  * [[Code mapping]]
 
 
 
