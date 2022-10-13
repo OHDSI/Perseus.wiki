@@ -24,7 +24,10 @@ The entered SQL function will be applied to the source field value prior to the 
 ## Vocabulary lookup
 A configured lookup will be used for mapping value from the source field to concept ID prior to the transition to the CDM field
 <img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsLookup.gif"  height="600"/>
-<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsLookup2.gif"  height="600"/>
+
+***
+
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsLookup2.gif"  height="500"/>
 
 ## Mixed
 An SQL function transformation can be used together with Vocabulary lookup transformation
