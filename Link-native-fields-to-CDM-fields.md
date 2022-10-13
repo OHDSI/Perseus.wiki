@@ -27,7 +27,7 @@ A configured lookup will be used for mapping value from the source field to conc
 
 ***
 
-<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsLookup2.gif"  height="500"/>
+<img src="https://github.com/SoftwareCountry/Perseus/blob/master/images/LinkFieldsLookup2.gif"  height="550"/>
 
 ## Mixed
 An SQL function transformation can be used together with Vocabulary lookup transformation
