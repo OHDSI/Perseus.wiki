@@ -42,6 +42,12 @@ The typical sequence:
   * [[Generate ETL document]] 
   * [[Check data quality]] 
   * [[Code mapping]]
+    * [Load new codes] (https://github.com/SoftwareCountry/Perseus/wiki/Code-mapping#load-new-codes-that-you-would-like-to-map-to-omop-vocabulary-concepts)
+    * [Configure mapping] (https://github.com/SoftwareCountry/Perseus/wiki/Code-mapping#configure-mapping-apply-filters-and-run-term-similarity-approach-to-map-source-codes-to-omop-vocabulary-concepts)
+    * [Reviewing] (https://github.com/SoftwareCountry/Perseus/wiki/Code-mapping#reviewing-and-saving-results)
+    * [Modify] (https://github.com/SoftwareCountry/Perseus/wiki/Code-mapping#modify-saved-lookup)
+    * [Usage in ETL] (https://github.com/SoftwareCountry/Perseus/wiki/Code-mapping#usage-new-lookup-in-etl)
+    * [Drop] (https://github.com/SoftwareCountry/Perseus/wiki/Code-mapping#drop-lookup)
 
 
 
