@@ -1,4 +1,4 @@
-You can use configured mapping for conversion source database to CDM format, supported database platforms (SQL Server/Azure, PostgreSQL, MySQL)
+You can use configured mapping for conversion source database to CDM format, supported database platforms (SQL Server/Azure, PostgreSQL, MySQL, Databricks)
 
 The typical sequence for converting native dataset to the CDM format:
 
@@ -34,3 +34,11 @@ The typical sequence for converting native dataset to the CDM format:
 * **User name:** user
 * **Password:** asdfgh1234
 * **Database Name:** database_name
+
+### Databricks
+* **Data type:** Databricks
+* **Server location:** servername.azuredatabricks.net
+* **Port:** 443
+* **HTTP path:** http-path
+* **Password:** asdfgh1234
+* **Schema Name:** schema_name
