@@ -5,7 +5,7 @@ The typical sequence:
 
 1. Connect to the source database (you need to input the credentials of the database) or delimited text file and click "Test Connection".
 
-**The user can operate with the following data types:** delimited text files, SAS files, MySQL, SQL Server, Oracle, PostgreSQL, Microsoft Access, Amazon RedShift, PDW, Teradata, Google BigQuery, Azure SQL Database.
+**The user can operate with the following data types:** delimited text files, SAS files, MySQL, SQL Server, Oracle, PostgreSQL, Microsoft Access, Amazon RedShift, PDW, Teradata, Google BigQuery, Azure SQL Database, Databricks.
 
 2. Select the tables to be scanned.
 3. Upload the scan report to Perseus or download it to a local machine.
