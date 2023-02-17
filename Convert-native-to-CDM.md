@@ -39,6 +39,6 @@ The typical sequence for converting native dataset to the CDM format:
 * **Data type:** Databricks
 * **Server location:** servername.azuredatabricks.net
 * **Port:** 443
-* **HTTP path:** sql/protocolv1/o/<workspace-id>/<cluster-id>
+* **HTTP path:** sql/protocolv1/o/workspace-id/cluster-id
 * **Password:** personal-access-token
 * **Schema Name:** schema_name
